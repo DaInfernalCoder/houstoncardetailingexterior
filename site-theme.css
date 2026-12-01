@@ -8,7 +8,7 @@
 .kh{position:sticky;top:0;z-index:60;background:rgba(247,241,232,.97);color:#17120e;border-bottom:1px solid rgba(127,127,127,.28);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
 .kh-in{max-width:1180px;margin:0 auto;padding:10px 24px;display:flex;align-items:center;justify-content:space-between;gap:18px}
 .kh-brand{display:inline-flex;align-items:center;gap:10px;color:#17120e;text-decoration:none;font-family:var(--display);font-weight:700;font-size:1.06rem;line-height:1.1}
-.kh-brand img{width:auto;height:46px;max-width:240px;display:block}.kh-brand span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}@media(max-width:560px){.kh-brand img{height:36px;max-width:190px}}
+.kh-brand img{width:auto;height:46px;max-width:270px;display:block}.kh-brand span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}@media(max-width:560px){.kh-brand img{height:36px;max-width:190px}}
 .kh-nav{display:flex;align-items:center;gap:20px}
 .kh-nav a{color:#17120e;text-decoration:none;font-weight:600;font-size:.95rem;display:inline-flex;align-items:center;min-height:44px}
 .kh-nav a:not(.kh-book):not(.kh-call):hover{color:var(--accent)}
