@@ -1,5 +1,39 @@
 {
-  "config": {},
+  "config": {
+    "cleanUrls": true,
+    "trailingSlash": true,
+    "headers": [
+      {
+        "source": "/(.*)",
+        "headers": [
+          {
+            "key": "Strict-Transport-Security",
+            "value": "max-age=31536000; includeSubDomains"
+          },
+          {
+            "key": "X-Content-Type-Options",
+            "value": "nosniff"
+          },
+          {
+            "key": "X-Frame-Options",
+            "value": "SAMEORIGIN"
+          },
+          {
+            "key": "Referrer-Policy",
+            "value": "strict-origin-when-cross-origin"
+          },
+          {
+            "key": "Permissions-Policy",
+            "value": "camera=(), microphone=(), geolocation=()"
+          },
+          {
+            "key": "Content-Security-Policy",
+            "value": "default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https:; connect-src 'self' https://cloudflareinsights.com; frame-ancestors 'self'; base-uri 'self'; form-action 'self'"
+          }
+        ]
+      }
+    ]
+  },
   "domains": [
     {
       "name": "www.houstoncardetailingexterior.shop",
@@ -31,29 +65,64 @@
     }
   ],
   "files": [
+    "/4be71c90d2a5463f8e07b1a9c6d3f258.txt",
     "/about/index.html",
     "/assets/detail-chrome.jpg",
+    "/assets/detail-chrome.webp",
     "/assets/detail-interior.jpg",
+    "/assets/detail-interior.webp",
     "/assets/detail-wheel.jpg",
+    "/assets/detail-wheel.webp",
     "/assets/favicon.svg",
     "/assets/hero-finish.jpg",
+    "/assets/hero-finish.webp",
     "/assets/logo-cream.svg",
     "/assets/logo.svg",
+    "/assets/photos/exterior-foam-wash.webp",
+    "/assets/photos/exterior-paint-correction.webp",
+    "/assets/photos/exterior-polished-trim.webp",
+    "/assets/photos/exterior-premium-car.webp",
+    "/assets/photos/exterior-wheel-foam.webp",
     "/assets/service-polish.jpg",
+    "/assets/service-polish.webp",
     "/assets/service-seat.jpg",
+    "/assets/service-seat.webp",
+    "/blog/brake-dust-and-wheels-what-actually-works/index.html",
+    "/blog/hand-wash-vs-automatic-car-wash-for-houston-drivers/index.html",
+    "/blog/index.html",
+    "/blog/removing-tree-sap-pollen-and-bird-droppings-from-paint/index.html",
     "/contact/index.html",
+    "/faq/index.html",
+    "/gallery/index.html",
     "/index.html",
     "/llms.txt",
+    "/locations/highland-village-houston-tx/exterior-car-detailing-highland-village/index.html",
+    "/locations/highland-village-houston-tx/headlight-restoration-highland-village/index.html",
+    "/locations/highland-village-houston-tx/index.html",
+    "/locations/highland-village-houston-tx/interior-car-detailing-highland-village/index.html",
+    "/locations/highland-village-houston-tx/mobile-car-wash-highland-village/index.html",
+    "/locations/index.html",
+    "/locations/river-oaks-houston-tx/exterior-car-detailing-river-oaks/index.html",
+    "/locations/river-oaks-houston-tx/headlight-restoration-river-oaks/index.html",
+    "/locations/river-oaks-houston-tx/index.html",
+    "/locations/river-oaks-houston-tx/interior-car-detailing-river-oaks/index.html",
+    "/locations/river-oaks-houston-tx/mobile-car-wash-river-oaks/index.html",
+    "/locations/upper-kirby-houston-tx/exterior-car-detailing-upper-kirby/index.html",
+    "/locations/upper-kirby-houston-tx/headlight-restoration-upper-kirby/index.html",
+    "/locations/upper-kirby-houston-tx/index.html",
+    "/locations/upper-kirby-houston-tx/interior-car-detailing-upper-kirby/index.html",
+    "/locations/upper-kirby-houston-tx/mobile-car-wash-upper-kirby/index.html",
     "/portfolio-components.css",
     "/portfolio-components.js",
+    "/reviews/index.html",
     "/robots.txt",
     "/script.js",
-    "/seo-pages.css",
     "/services/exterior-car-detailing/index.html",
     "/services/headlight-restoration/index.html",
     "/services/index.html",
     "/services/interior-car-detailing/index.html",
     "/services/mobile-car-wash/index.html",
+    "/site-theme.css",
     "/sitemap.xml",
     "/styles.css"
   ]

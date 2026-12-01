@@ -1,27 +1,47 @@
 # Houston Mobile Car Detailing Exterior
 
-> Appointment-based mobile car detailing in Houston, Texas.
+> Appointment-based mobile exterior car detailing for Upper Kirby, River Oaks and Highland Village in Houston, Texas.
 
-## Primary pages
-- [Homepage](https://houstoncardetailingexterior.shop/): Business, service, pricing, process, and contact information.
-- [Services](https://houstoncardetailingexterior.shop/#services): Interior, exterior, and complete vehicle detailing options.
-- [Local service information](https://houstoncardetailingexterior.shop/#local-detailing): How mobile detailing works in Houston.
-
-## Verified business facts
-- Business name: Houston Mobile Car Detailing Exterior
-- Primary service area: Houston, Texas
-- Telephone: +1 346-643-9249
-- Service: Appointment-based mobile car detailing
+## Key facts
+- Business: Houston Mobile Car Detailing Exterior
+- Address: 2409 Maconda Ln, Houston, TX 77027
+- Phone: +1 346-643-9249
 - Booking: https://houstoncardetailingexterior.shop/scheduling
-- Google review profile: https://g.page/r/CaLRT_QpJ7yYEBM/review
+- Services: interior car detailing, exterior car detailing, mobile car wash, headlight restoration
+- Neighborhoods: Upper Kirby, River Oaks, Highland Village
+- Pricing on the home page: Basic Detail $200, Premium Detail $250, Exterior Wash add-on $50
 
-<!-- SEO-NEXT:START -->
-## Expanded pages
-- [Services](https://houstoncardetailingexterior.shop/services/)
-- [Interior Car Detailing](https://houstoncardetailingexterior.shop/services/interior-car-detailing/)
-- [Exterior Car Detailing](https://houstoncardetailingexterior.shop/services/exterior-car-detailing/)
-- [Mobile Car Wash](https://houstoncardetailingexterior.shop/services/mobile-car-wash/)
-- [Headlight Restoration & Polishing](https://houstoncardetailingexterior.shop/services/headlight-restoration/)
-- [About](https://houstoncardetailingexterior.shop/about/)
-- [Contact](https://houstoncardetailingexterior.shop/contact/)
-<!-- SEO-NEXT:END -->
+## Core pages
+- [Home](https://houstoncardetailingexterior.shop/)
+- [Exterior Car Detailing in Houston, TX](https://houstoncardetailingexterior.shop/services/exterior-car-detailing/)
+- [Interior Car Detailing in Houston, TX](https://houstoncardetailingexterior.shop/services/interior-car-detailing/)
+- [Mobile Car Wash in Houston, TX](https://houstoncardetailingexterior.shop/services/mobile-car-wash/)
+- [Headlight Polishing in Houston, TX](https://houstoncardetailingexterior.shop/services/headlight-restoration/)
+- [Mobile Exterior Detailing Services in Houston, TX](https://houstoncardetailingexterior.shop/services/)
+- [Mobile Car Detailing in Upper Kirby, Houston TX](https://houstoncardetailingexterior.shop/locations/upper-kirby-houston-tx/)
+- [Mobile Car Detailing in River Oaks, Houston TX](https://houstoncardetailingexterior.shop/locations/river-oaks-houston-tx/)
+- [Mobile Car Detailing in Highland Village, Houston TX](https://houstoncardetailingexterior.shop/locations/highland-village-houston-tx/)
+- [Houston Exterior Detailing Areas](https://houstoncardetailingexterior.shop/locations/)
+- [Hand Wash vs Automatic Car Wash for Houston Drivers](https://houstoncardetailingexterior.shop/blog/hand-wash-vs-automatic-car-wash-for-houston-drivers/)
+- [Removing Tree Sap, Pollen and Bird Droppings From Paint](https://houstoncardetailingexterior.shop/blog/removing-tree-sap-pollen-and-bird-droppings-from-paint/)
+- [Brake Dust and Wheels: What Actually Works to Clean Them](https://houstoncardetailingexterior.shop/blog/brake-dust-and-wheels-what-actually-works/)
+- [Car Exterior Care Blog for Houston Drivers](https://houstoncardetailingexterior.shop/blog/)
+- [About Houston Mobile Car Detailing Exterior](https://houstoncardetailingexterior.shop/about/)
+- [Contact Houston Mobile Car Detailing Exterior](https://houstoncardetailingexterior.shop/contact/)
+- [Customer Reviews](https://houstoncardetailingexterior.shop/reviews/)
+- [Photo Gallery](https://houstoncardetailingexterior.shop/gallery/)
+- [FAQ](https://houstoncardetailingexterior.shop/faq/)
+
+## Service pages in each neighborhood
+- [Exterior Detailing in Upper Kirby, TX](https://houstoncardetailingexterior.shop/locations/upper-kirby-houston-tx/exterior-car-detailing-upper-kirby/)
+- [Interior Detailing in Upper Kirby, TX](https://houstoncardetailingexterior.shop/locations/upper-kirby-houston-tx/interior-car-detailing-upper-kirby/)
+- [Mobile Car Wash in Upper Kirby, TX](https://houstoncardetailingexterior.shop/locations/upper-kirby-houston-tx/mobile-car-wash-upper-kirby/)
+- [Headlight Polishing in Upper Kirby, TX](https://houstoncardetailingexterior.shop/locations/upper-kirby-houston-tx/headlight-restoration-upper-kirby/)
+- [Exterior Detailing in River Oaks, TX](https://houstoncardetailingexterior.shop/locations/river-oaks-houston-tx/exterior-car-detailing-river-oaks/)
+- [Interior Detailing in River Oaks, TX](https://houstoncardetailingexterior.shop/locations/river-oaks-houston-tx/interior-car-detailing-river-oaks/)
+- [Mobile Car Wash in River Oaks, TX](https://houstoncardetailingexterior.shop/locations/river-oaks-houston-tx/mobile-car-wash-river-oaks/)
+- [Headlight Polishing in River Oaks, TX](https://houstoncardetailingexterior.shop/locations/river-oaks-houston-tx/headlight-restoration-river-oaks/)
+- [Exterior Detailing in Highland Village, TX](https://houstoncardetailingexterior.shop/locations/highland-village-houston-tx/exterior-car-detailing-highland-village/)
+- [Interior Detailing in Highland Village, TX](https://houstoncardetailingexterior.shop/locations/highland-village-houston-tx/interior-car-detailing-highland-village/)
+- [Mobile Car Wash in Highland Village, TX](https://houstoncardetailingexterior.shop/locations/highland-village-houston-tx/mobile-car-wash-highland-village/)
+- [Headlight Polishing in Highland Village, TX](https://houstoncardetailingexterior.shop/locations/highland-village-houston-tx/headlight-restoration-highland-village/)

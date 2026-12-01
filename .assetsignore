@@ -14,3 +14,16 @@ node_modules
 /scripts/preflight_site.py
 .github
 markdown.mjs
+/seo
+/GMB-DESCRIPTION.txt
+/GMB-INFO.txt
+/SOURCES.txt
+/DESIGN.md
+/business-photos
+/cover-photos
+/storefront-photos
+/logo
+/Products and Services.md
+/package.json
+/package-lock.json
+/registry-record.json
